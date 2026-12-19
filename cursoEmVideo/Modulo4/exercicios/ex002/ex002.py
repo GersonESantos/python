@@ -1,17 +1,24 @@
 # Declaração de Classe
 class Gafanhoto:
-    def __init__(self, nome, idade, sexo, login):   #  Metodo Construtor
-        # Aributos de Instancia
-        self.nome = nome
-        self.idade = idade
-        self.sexo = sexo
-        self.login = login
-        self.totalAssistido = 0
-    def assistirMaisUm(self):
-        self.totalAssistido += 1    
-    def __str__(self):
-        return f'Gafanhoto: {self.nome}, Idade: {self.idade}, Sexo: {self.sexo}, Login: {self.login}, Total Assistido: {self.totalAssistido}'
-g1 = Gafanhoto('João', 20, 'M', 'joaogamer')
-g1.assistirMaisUm()
-g1.assistirMaisUm()
-g1.assistirMaisUm()
+    def __init__(self, n, i): # Método Construtor
+        # Atributos de Instância
+        self.nome = n
+        self.idade = i
+
+    # Métodos de Instância
+    def aniversario(self):
+        self.idade = self.idade + 1
+
+    def mensagem(self):
+        return f"{self.nome} é Gafanhoto(a) e tem {self.idade} anos de idade."
+
+# Declaração de Objetos
+g1 = Gafanhoto("Maria", 17 )
+
+g1.aniversario()
+print(g1.mensagem())
+
+g2 = Gafanhoto()
+g2.nome = "Mauro"
+g2.idade = 53
+print(g2.mensagem())
