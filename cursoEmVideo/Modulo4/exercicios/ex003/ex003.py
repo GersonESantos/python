@@ -7,8 +7,8 @@ class ContaBancaria:
         self.titular = nome
         self.saldo = saldo
     def __str__(self):
-        return f"A conta {self.id} de {self.titular} tem R$ {self.saldo:,2f} de saldo"
+        return f"A conta {self.id} de {self.titular} tem R$ {self.saldo:,.2f} de saldo"
 
-    c1 = ContaBancaria(id=123, nome="Gerson", saldo= 10000)
+c1 = ContaBancaria(id=123, nome="Gerson", saldo= 10000)
 
-    print(c1)
+print(c1)
